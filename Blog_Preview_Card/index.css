@@ -1,0 +1,29 @@
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Root variables for colors and fonts */
+:root {
+    --clr-yellow: #fdd663;
+    --white: #FFFFFF;
+    --gray950: #121212;
+
+    --ff-main: "Figtree", sans-serif;
+}
+
+/* Body base styles */
+body {
+    font-family: var(--ff-main);
+    background-color: var(--clr-yellow);
+    color: var(--gray950);
+}
+
+/* Attribution link color */
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+/* Optional: small hover effect for card title */
+.card-title:hover {
+    color: var(--clr-yellow);
+    cursor: pointer;
+}
